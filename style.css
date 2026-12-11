@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #f5f6f8;
+    color: #202735;
+}
+
+
+
+
+header {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.nav {
+    width: 80%;
+    margin: auto;
+    padding: 15px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav h2 {
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333;
+}
+
+
+
+
+.home {
+    width: 80%;
+    margin: auto;
+    padding: 70px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+.home-content {
+    width: 55%;
+}
+
+.home-content h1 {
+    font-size: 32px;
+}
+
+.home-content h3 {
+    color: #2463c5;
+    font-size: 16px;
+}
+
+.home-content p {
+    line-height: 1.6;
+}
+
+.home-content button {
+    background-color: #2463c5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+}
+
+.profile {
+    width: 35%;
+    padding: 25px;
+    background-color: #eeeeee;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+
+
+.bio {
+    padding: 60px 15%;
+    text-align: center;
+    background-color: white;
+}
+
+.bio h2,
+.portfolio h2,
+.skills h2,
+.contact h2 {
+    font-size: 28px;
+}
+
+.bio-text {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+
+
+.portfolio {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.project {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 32%;
+    text-align: left;
+}
+
+.project p {
+    line-height: 1.5;
+}
+
+
+
+.skills {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: white;
+}
+
+.skill-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.technical,
+.languages {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+}
+
+.technical {
+    width: 60%;
+}
+
+.languages {
+    width: 30%;
+}
+
+.technical h4 {
+    color: #2463c5;
+}
+
+.skill-list {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.skill-list span {
+    border: 1px solid #ddd;
+    padding: 10px 15px;
+    border-radius: 20px;
+}
+
+.language {
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+.language p {
+    font-size: 13px;
+}
+
+
+
+
+.contact {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.contact-box {
+    width: 60%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+
+
+footer {
+    background-color: white;
+    border-top: 1px solid #ddd;
+    text-align: center;
+    padding: 15px;
+}
